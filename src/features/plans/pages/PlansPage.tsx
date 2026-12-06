@@ -26,6 +26,7 @@ interface PlanLimits {
   accessPrasannaJothidam: boolean;
   accessNumerology: boolean;
   accessKaiRekhai: boolean;
+  accessPanjaPatchi: boolean;
   // Counts
   jathagamCount: number; basicPoruthamCount: number; advancedPoruthamCount: number;
   muhurtamSearchCount: number; rasiBalanSearchCount: number;
@@ -140,6 +141,13 @@ const ACCESS_SECTIONS: Section[] = [
       { key: 'accessKaiRekhai', label: 'Kai Rekhai (Palmistry) module — off until you\'re ready to launch it', bool: true },
     ],
   },
+  {
+    title: 'Panja Patchi',
+    icon: '🦚',
+    fields: [
+      { key: 'accessPanjaPatchi', label: 'Panja Patchi screen — users without it see the feature intro and a Subscribe button', bool: true },
+    ],
+  },
 ];
 
 // Flat list for "Enable All / Disable All" and card display
@@ -242,6 +250,7 @@ const DEFAULT_LIMITS: PlanLimits = {
   accessPrasannaJothidam: false,
   accessNumerology: false,
   accessKaiRekhai: false,
+  accessPanjaPatchi: false,
   // Counts
   jathagamCount: 0, basicPoruthamCount: 0, advancedPoruthamCount: 0,
   muhurtamSearchCount: 0, rasiBalanSearchCount: 0,
