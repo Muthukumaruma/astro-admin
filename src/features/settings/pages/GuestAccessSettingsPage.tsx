@@ -16,6 +16,7 @@ const GUEST_GATES = [
   { key: 'appointments',             label: 'Appointments' },
   { key: 'prasannaJothidam',         label: 'Prasanna Jothidam' },
   { key: 'panjaPatchi',              label: 'Panja Patchi' },
+  { key: 'muhurtam',                 label: 'Muhurtam Finder' },
 ];
 
 export default function GuestAccessSettingsPage() {
